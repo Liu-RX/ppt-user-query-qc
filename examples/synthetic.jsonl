@@ -1,0 +1,4 @@
+{"messages":[{"role":"user","content":"<environment_context>synthetic metadata</environment_context>"},{"role":"user","content":[{"type":"text","text":"制作一份 5 页 PPT，面向中学生讲解月相变化。每页包含标题、一条要点和一个示意图。"}]}]}
+{"messages":[{"role":"user","content":"请把现有 PPT 第 3 页的柱状图改成折线图，沿用原图例和数据。今晚需要审阅。"}]}
+{"messages":[{"role":"user","content":"看着不对劲，弄一下。"}]}
+{"messages":[{"role":"user","content":"<system-reminder>synthetic metadata</system-reminder>"},{"role":"user","content":"任务完成【Task_Done】"}]}

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+*.swp
+*.tmp
+*.jsonl
+!examples/synthetic.jsonl
+results/
